@@ -1,0 +1,1 @@
+* [Nearby Entities](https://github.com/MerchantPug/cursedorigins/wiki/Nearby-Entities)
