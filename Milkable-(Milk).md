@@ -1,4 +1,4 @@
-An active power that replaces any held bucket with a milk bucket.
+Power Type. An active power that replaces any held bucket with a milk bucket.
 
 Type ID: `cursedorigins:milkable_milk`
 
