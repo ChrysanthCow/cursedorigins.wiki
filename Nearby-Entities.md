@@ -2,7 +2,7 @@
 
 [Entity Condition.](https://origins.readthedocs.io/en/latest/entity_conditions/) Checks whether a specific type of entity is within the specified bounding box of the player.
 
-Type ID: origins:block_collision
+Type ID: `cursedorigins:nearby_entities`
 
 Fields:
 
