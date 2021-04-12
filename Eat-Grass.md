@@ -1,4 +1,4 @@
-An active power that munches types of grass blocks.
+Power Type. An active power that munches types of grass blocks.
 
 Type ID: `cursedorigins:eat_grass`
 
