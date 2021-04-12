@@ -1,4 +1,4 @@
-Power Type. An active power that munches types of grass blocks.
+Power Type. An active power that munches types of grass blocks, giving different hunger levels.
 
 Type ID: `cursedorigins:eat_grass`
 
