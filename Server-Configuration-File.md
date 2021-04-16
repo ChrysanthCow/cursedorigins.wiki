@@ -7,7 +7,7 @@
 
 You are able to find this configuration file at `([GAME/SERVER DIRECTORY]/config/cursedorigins_server.toml)`
 
-*Remember to add to (cursedorigins/tags/items/minotaur_edible.json) if you want your items to be edible.*
+*Remember to add to `(cursedorigins/tags/items/minotaur_edible.json)` if you want your items to be edible.*
 
 ***
 ## Examples
