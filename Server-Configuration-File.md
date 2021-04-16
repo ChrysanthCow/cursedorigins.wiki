@@ -7,8 +7,6 @@
 
 You are able to find this configuration file at `([GAME/SERVER DIRECTORY]/config/cursedorigins_server.toml)`
 
-
-
 ***
 ## Examples
     [[minotaur_food]]
