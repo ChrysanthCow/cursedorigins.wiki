@@ -12,4 +12,5 @@
 
 ***
 **Config**
+
 [Server Configuration File](https://github.com/MerchantPug/cursedorigins/wiki/Server-Configuration-File)
