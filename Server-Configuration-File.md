@@ -1,7 +1,5 @@
 ## Server Configuration File
 
-**Thank you TheMisteryMan**
-
 ### Modifying what the Minotaur can eat
 
 **If you are editing the Minotaur's edible items, you must edit the config file on both the client and the server**
