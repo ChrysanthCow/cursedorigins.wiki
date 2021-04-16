@@ -9,7 +9,7 @@ You are able to find this configuration file at `([GAME/SERVER DIRECTORY]/config
 
 *Remember to add to `(cursedorigins/tags/items/minotaur_edible.json)` if you want your items to be edible.*
 
-You are required to reload the game upon making changes to this file
+**You are required to reload the game upon making changes to this file.**
 
 ***
 ## Examples
