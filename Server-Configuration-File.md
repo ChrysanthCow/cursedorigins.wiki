@@ -1,5 +1,6 @@
 ## Server Configuration File
 
+**Thank you TheMisteryMan**
 
 ### Modifying what the Minotaur can eat
 
