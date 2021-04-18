@@ -8,4 +8,4 @@ This wiki assumes you have knowledge about Origins Datapack creation. If you don
 
 **Credits Relating to Code:**
 * Ultra (MobOrigins) for allowing me to use their `nearby_entities` entity condition.
-* TheMisteryMan, I was referencing the edible item config code from their project.
+* TheMisteryMan, I was heavily referencing the edible item config code from their project.
